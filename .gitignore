@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Scraping
+/.vscode
+/src/scraping/car_scraper.py
+/notebooks/comments.ipynb
+/tests
+/src/visualization

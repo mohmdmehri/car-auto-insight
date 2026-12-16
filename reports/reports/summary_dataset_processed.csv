@@ -1,0 +1,33 @@
+Column Name,Data Type,Number of Rows,Missing Count,Duplicated Count
+Id,str,9069,0,0
+Manufactures,str,9069,0,8982
+Brand,str,9069,0,8966
+Model,str,9069,0,8252
+Color,str,9069,0,9030
+Production Year,int64,9069,0,9030
+Mileage,int64,9069,0,8134
+Fuel Type,str,9069,0,9062
+Gearbox Type,str,9069,0,9066
+Insurance Remaining,str,9069,0,9056
+Engine Condition,str,9069,0,9065
+Chassis Condition,str,9069,0,9065
+Gearbox Condition,str,9069,0,9064
+Body Condition,str,9069,0,9053
+Overall Condition,str,9069,0,9064
+Price,float64,9069,0,7576
+Payment Type,str,9069,0,9064
+Exchange Possible,str,9069,0,9067
+City,str,9069,0,9068
+District,str,9069,0,8666
+Tehran Municipal Region,str,9069,0,9011
+Avg Mileage Year,float64,9069,0,7223
+Type Sellers,str,9069,0,9067
+Title,str,9069,0,523
+Time To Ladder,str,9069,0,8809
+Price Cat,str,9069,0,9064
+Age Cat,str,9069,0,9066
+Avg Mileage Year Cat,str,9069,0,9066
+Published Hours Cat,str,9069,0,9063
+Bump Hours Cat,str,9069,0,9063
+Url,str,9069,0,0
+Status,str,9069,0,9067
